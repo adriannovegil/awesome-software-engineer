@@ -689,9 +689,13 @@ The techniques, platforms and practices for extracting insights from data at sca
 
 ## 30. References
 
+Additional resources, newsletters and reference material for software engineers.
+
 - [The Pragmatic Engineer (Gergely Orosz)](https://newsletter.pragmaticengineer.com/) - The most widely read newsletter by senior software engineers. Covers compensation, career growth, industry trends, big tech engineering practices and the human side of building software organisations. Essential for staying informed beyond the technical layer.
 
 ## 31. License
+
+This work is released under the CC0 1.0 Universal license.
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0)
 
