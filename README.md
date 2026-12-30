@@ -247,7 +247,7 @@ If you can only read a few things, start here:
 <!--lint ignore double-link-->
 - [EventSourcingDB — Designing Read Models](https://www.eventsourcingdb.io/blog/designing-read-models/) - Very practical for designing rebuildable projections: insists they must be idempotent, deterministic and free of external state dependencies, tied directly to rebuild from scratch.
 <!--lint ignore double-link-->
-- [eventsourcing.readthedocs — Projection](https://eventsourcing.readthedocs.io/en/latest/topics/domain.html#projections) - Excellent for reliable projection operations: saving the materialised view together with the tracking/checkpoint atomically so the projection is a deterministic, recoverable function of the log.
+- [eventsourcing.readthedocs — Projection](https://eventsourcing.readthedocs.io/en/latest/reference/projections.html) - Excellent for reliable projection operations: saving the materialised view together with the tracking/checkpoint atomically so the projection is a deterministic, recoverable function of the log.
 <!--lint ignore double-link-->
 - [Kurrent / EventStoreDB — Catch-up Subscriptions + Checkpointing](https://developers.eventstore.com/clients/grpc/subscribing-to-streams/) - How to resume, reprocess and avoid restarting from zero after a failure; how to achieve "exactly once" semantics in practice when checkpoint and projection update are stored atomically.
 <!--lint ignore double-link-->
@@ -267,7 +267,7 @@ If you can only read a few things, start here:
 <!--lint ignore double-link-->
 - [EventSourcingDB — Designing Read Models](https://www.eventsourcingdb.io/blog/designing-read-models/) - Highly recommended: a read model can be torn down and rebuilt, but the projection must be idempotent, deterministic and free of unnecessary side effects. Also suggests snapshots when volume justifies them.
 <!--lint ignore double-link-->
-- [eventsourcing.readthedocs — Projection](https://eventsourcing.readthedocs.io/en/latest/topics/domain.html#projections) - Explains very well the idea of processing events in order, saving projected state and tracking object in the same transaction, and resuming from the last confirmed point. One of the best vendor-neutral references on "reliable projection".
+- [eventsourcing.readthedocs — Projection](https://eventsourcing.readthedocs.io/en/latest/reference/projections.html) - Explains very well the idea of processing events in order, saving projected state and tracking object in the same transaction, and resuming from the last confirmed point. One of the best vendor-neutral references on "reliable projection".
 <!--lint ignore double-link-->
 - [CQRS.com — Projections](https://cqrs.wordpress.com/) - Good quick read to share within the team: a projection derives state from events, can feed several views and is replaceable.
 
